@@ -32,6 +32,7 @@ My LeetCode DSA practice solutions
 | [0226-invert-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 | [0547-number-of-provinces](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 ## Binary Tree
 | Problem Name | Difficulty |
@@ -83,6 +84,7 @@ My LeetCode DSA practice solutions
 | [0322-coin-change](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0547-number-of-provinces](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 | [0994-rotting-oranges](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
 ## Knapsack Problem
@@ -134,6 +136,7 @@ My LeetCode DSA practice solutions
 | [0207-course-schedule](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0207-course-schedule/) | Medium |
 | [0547-number-of-provinces](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
@@ -152,8 +155,17 @@ My LeetCode DSA practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0207-course-schedule/) | Medium |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 ## Directed Acyclic Graph
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0207-course-schedule](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0207-course-schedule/) | Medium |
+## Kosaraju's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
+## Tarjan's SCC Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 <!---LeetCode Topics End-->
