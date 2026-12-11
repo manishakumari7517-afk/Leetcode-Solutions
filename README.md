@@ -50,6 +50,7 @@ My LeetCode DSA practice solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0198-house-robber](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0300-longest-increasing-subsequence](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0300-longest-increasing-subsequence/) | Medium |
@@ -120,6 +121,7 @@ My LeetCode DSA practice solutions
 ## Bit Manipulation
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0231-power-of-two](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0231-power-of-two/) | Easy |
 ## Longest Common Subsequence
 | Problem Name | Difficulty |
@@ -181,4 +183,8 @@ My LeetCode DSA practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0416-partition-equal-subset-sum](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
+## Backtracking
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
 <!---LeetCode Topics End-->
