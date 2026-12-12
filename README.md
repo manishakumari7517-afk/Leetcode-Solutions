@@ -104,6 +104,7 @@ My LeetCode DSA practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
+| [0058-length-of-last-word](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0072-edit-distance/) | Medium |
 | [0242-valid-anagram](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0516-longest-palindromic-subsequence](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0516-longest-palindromic-subsequence/) | Medium |
