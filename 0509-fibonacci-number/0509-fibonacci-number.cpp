@@ -15,7 +15,7 @@ vector<int> dp;
     //     return dp[2];
     //  }
     int fibo(int n, vector<int>& dp) {
-        if(n <= 0 or n == 1)return n;
+        if(n <= 1)return n;
         if(dp[n] != -1)return dp[n];
         return dp[n] = fib(n-1) + fib(n-2);
     }
