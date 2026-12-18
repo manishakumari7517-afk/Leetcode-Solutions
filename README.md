@@ -57,6 +57,7 @@ My LeetCode DSA practice solutions
 | [0322-coin-change](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0322-coin-change/) | Medium |
 | [0416-partition-equal-subset-sum](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0416-partition-equal-subset-sum/) | Medium |
 | [0994-rotting-oranges](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0994-rotting-oranges/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -138,6 +139,7 @@ My LeetCode DSA practice solutions
 | [0200-number-of-islands](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0547-number-of-provinces](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0547-number-of-provinces/) | Medium |
 | [0785-is-graph-bipartite](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Graph Theory
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -146,6 +148,7 @@ My LeetCode DSA practice solutions
 | [0785-is-graph-bipartite](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0785-is-graph-bipartite/) | Medium |
 | [0802-find-eventual-safe-states](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0802-find-eventual-safe-states/) | Medium |
 | [0841-keys-and-rooms](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0841-keys-and-rooms/) | Medium |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 ## Matrix
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -188,4 +191,20 @@ My LeetCode DSA practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
+## Minimum Spanning Tree
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Prim's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Kruskal's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Borůvka's Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
 <!---LeetCode Topics End-->
