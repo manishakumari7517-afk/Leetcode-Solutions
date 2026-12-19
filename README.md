@@ -50,6 +50,7 @@ My LeetCode DSA practice solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0198-house-robber](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0198-house-robber/) | Medium |
 | [0200-number-of-islands](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
@@ -104,6 +105,7 @@ My LeetCode DSA practice solutions
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0020-valid-parentheses](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
 | [0058-length-of-last-word](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0058-length-of-last-word/) | Easy |
 | [0072-edit-distance](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0072-edit-distance/) | Medium |
@@ -207,4 +209,8 @@ My LeetCode DSA practice solutions
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/1584-min-cost-to-connect-all-points/) | Medium |
+## Trie
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0014-longest-common-prefix](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 <!---LeetCode Topics End-->
