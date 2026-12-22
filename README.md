@@ -50,6 +50,7 @@ My LeetCode DSA practice solutions
 ## Array
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0014-longest-common-prefix](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0014-longest-common-prefix/) | Easy |
 | [0078-subsets](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0078-subsets/) | Medium |
 | [0198-house-robber](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0198-house-robber/) | Medium |
@@ -117,6 +118,7 @@ My LeetCode DSA practice solutions
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0001-two-sum](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0242-valid-anagram](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
