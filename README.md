@@ -20,6 +20,7 @@ My LeetCode DSA practice solutions
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0102-binary-tree-level-order-traversal](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Depth-First Search
@@ -40,6 +41,7 @@ My LeetCode DSA practice solutions
 | ------- | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0094-binary-tree-inorder-traversal/) | Easy |
 | [0098-validate-binary-search-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0098-validate-binary-search-tree/) | Medium |
+| [0102-binary-tree-level-order-traversal](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0226-invert-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0226-invert-binary-tree/) | Easy |
 ## Binary Search Tree
@@ -84,6 +86,7 @@ My LeetCode DSA practice solutions
 ## Breadth-First Search
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0102-binary-tree-level-order-traversal](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0102-binary-tree-level-order-traversal/) | Medium |
 | [0104-maximum-depth-of-binary-tree](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0104-maximum-depth-of-binary-tree/) | Easy |
 | [0200-number-of-islands](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0200-number-of-islands/) | Medium |
 | [0207-course-schedule](https://github.com/manishakumari7517-afk/Leetcode-Solutions/tree/main/0207-course-schedule/) | Medium |
